@@ -8,7 +8,7 @@ class Technician extends User
 
     public function __construct(int $id, string $name, string $email, string $speciality)
     {
-        // Initialise la partie commune (id, nom, e-mail) définie dans User.
+        
         parent::__construct($id, $name, $email);
 
         $speciality = trim($speciality);

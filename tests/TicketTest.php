@@ -1,6 +1,5 @@
 <?php
 
-// Activité 1 : relations entre objets.
 
 require_once __DIR__ . '/../src/Entity/Client.php';
 require_once __DIR__ . '/../src/Entity/Technician.php';

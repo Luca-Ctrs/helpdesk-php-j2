@@ -1,6 +1,5 @@
 <?php
 
-// Petit outil de test sans framework : affiche [OK] ou [ECHEC] pour chaque contrôle.
 
 function check(string $label, bool $condition): void
 {

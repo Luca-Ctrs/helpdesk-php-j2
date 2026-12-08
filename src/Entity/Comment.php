@@ -55,7 +55,7 @@ class Comment implements NotifiableInterface
         return $this->ticket;
     }
 
-    // Appelée par Ticket::addComment() pour rattacher le commentaire à son ticket.
+    
     public function attachToTicket(Ticket $ticket): void
     {
         if ($this->ticket !== null && $this->ticket !== $ticket) {

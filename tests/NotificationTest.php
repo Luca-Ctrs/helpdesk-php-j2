@@ -1,6 +1,5 @@
 <?php
 
-// Activité 3 : interface et polymorphisme.
 
 require_once __DIR__ . '/../src/Entity/Client.php';
 require_once __DIR__ . '/../src/Entity/Technician.php';
@@ -28,7 +27,7 @@ check('Le message du commentaire cite le ticket', str_contains($commentMessage, 
 $ticket->changeStatus('en_cours');
 check('Le message du ticket suit son état', str_contains($ticket->getNotificationMessage(), 'en cours'));
 
-// 4 et 5 : appel de la fonction polymorphe
+//4&5 appel de la fonction polymorphe
 ob_start();
 displayNotification($ticket);
 $output = ob_get_clean();
@@ -39,7 +38,6 @@ displayNotification($comment);
 $output = ob_get_clean();
 check('5. displayNotification() fonctionne avec un commentaire', str_contains($output, 'nouveau commentaire'));
 
-// 6 : collection d'objets notifiables
 $extra = new class implements NotifiableInterface {
     public function getNotificationMessage(): string
     {

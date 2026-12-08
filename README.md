@@ -64,7 +64,3 @@ helpdesk-j2/
   « ... ajouté au ticket #12 ». Un commentaire ne peut appartenir qu'à un seul ticket.
 - `User` valide l'adresse e-mail avec `filter_var()` et `FILTER_VALIDATE_EMAIL`.
 - Pas d'espace de noms ni d'autoload : chargement par `require_once`.
-
-## Difficultés rencontrées
-
-- *(À compléter avec tes propres difficultés.)*

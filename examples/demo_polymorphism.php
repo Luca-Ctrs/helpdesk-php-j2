@@ -1,8 +1,5 @@
 <?php
 
-// Activité 3 : interface et polymorphisme.
-// Utilisation : php examples/demo_polymorphism.php
-
 require_once __DIR__ . '/../src/Entity/Client.php';
 require_once __DIR__ . '/../src/Entity/Technician.php';
 require_once __DIR__ . '/../src/Entity/Comment.php';
@@ -26,7 +23,7 @@ foreach ($items as $item) {
     displayNotification($item);
 }
 
-// Une nouvelle classe qui respecte le contrat fonctionne sans modifier displayNotification().
+
 $extra = new class implements NotifiableInterface {
     public function getNotificationMessage(): string
     {

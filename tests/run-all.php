@@ -1,7 +1,5 @@
 <?php
 
-// Lance tous les fichiers tests/test-*.php et tests/*Test.php et résume le résultat.
-// Utilisation : php tests/run-all.php
 
 $files = array_merge(glob(__DIR__ . '/test-*.php'), glob(__DIR__ . '/*Test.php'));
 sort($files);

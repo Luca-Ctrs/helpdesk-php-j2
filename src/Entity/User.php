@@ -43,6 +43,5 @@ abstract class User
         return $this->name . ' (' . $this->getRole() . ')';
     }
 
-    // Chaque classe enfant doit définir son propre rôle.
     abstract public function getRole(): string;
 }

@@ -38,7 +38,9 @@ class Ticket implements NotifiableInterface
         $this->creator = $creator;
     }
 
-    // ---------- Lecture ----------
+
+
+
 
     public function getId(): int
     {
@@ -65,7 +67,9 @@ class Ticket implements NotifiableInterface
         return $this->status;
     }
 
-    // ---------- Relations ----------
+
+
+
 
     public function getCreator(): User
     {
@@ -93,7 +97,6 @@ class Ticket implements NotifiableInterface
             throw new InvalidArgumentException('Ce commentaire a deja ete ajoute a ce ticket.');
         }
 
-        // Peut lever une LogicException si le commentaire appartient déjà à un autre ticket.
         $comment->attachToTicket($this);
         $this->comments[] = $comment;
     }
@@ -109,7 +112,7 @@ class Ticket implements NotifiableInterface
         return count($this->comments);
     }
 
-    // ---------- Comportements métier ----------
+    
 
     public function display(): void
     {
@@ -152,7 +155,7 @@ class Ticket implements NotifiableInterface
         $this->status = 'ferme';
     }
 
-    // ---------- NotifiableInterface ----------
+    
 
     public function getNotificationMessage(): string
     {
@@ -165,7 +168,7 @@ class Ticket implements NotifiableInterface
         return 'Le ticket #' . $this->id . ' "' . $this->title . '" est actuellement ' . $label . '.';
     }
 
-    // ---------- Règles de validation (internes) ----------
+    
 
     private static function validateTitle(string $title): string
     {

@@ -1,7 +1,5 @@
 <?php
 
-// Activité 2 : héritage et classe abstraite.
-// Utilisation : php examples/demo_inheritance.php
 
 require_once __DIR__ . '/../src/Entity/User.php';
 require_once __DIR__ . '/../src/Entity/Client.php';
